@@ -27,52 +27,36 @@
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=MendozaDavidprogam&theme=github-dark&mode=dark" alt="Gráfica de actividad de David Mendoza" />
 </p>
 
-## 🛠️ Lenguajes & Herramientas
+## 🛠️ Lenguajes & Stack
 
-> ## Lenguajes de programación
+> ⚡ **100% automático** — esta tarjeta lee tus repositorios en tiempo real: si subes un repo nuevo en otro lenguaje, aparece solo.
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.gitskins.com/api/section/stack?username=MendozaDavidprogam&theme=github-dark&mode=dark" alt="Lenguajes más usados de David Mendoza" width="100%" />
 </p>
 
-> ## Frontend
+> ## 🧰 Herramientas que uso
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ## Backend
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="NestJS" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ## Bases de datos
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ## Herramientas
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="44" height="44" style="margin: 4px;" />
+  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="44" height="44" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" width="44" height="44" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="NestJS" width="44" height="44" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="44" height="44" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="44" height="44" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="44" height="44" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="44" height="44" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="44" height="44" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="44" height="44" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="44" height="44" style="margin: 4px;" />
 </p>
 
 ## 🚀 Proyectos destacados
 
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-| 🎮 [**pokemon-game**](https://github.com/MendozaDavidprogam/pokemon-game) | Juego de Pokémon para navegador: combate, captura, evoluciones, shinys y logros | JavaScript vanilla · PokéAPI |
-| 📰 [**PortalNoticia-app**](https://github.com/MendozaDavidprogam/PortalNoticia-app) | Portal de noticias full-stack con autenticación JWT y roles | React + Vite · NestJS · MongoDB |
-| 🃏 [**pokedex**](https://github.com/MendozaDavidprogam/pokedex) | Pokédex interactiva de la 1ª generación con stats y evoluciones | React · TypeScript · PokéAPI |
-| 📰 [**LABORATORIO-React-NextJS**](https://github.com/MendozaDavidprogam/LABORATORIO-React-NextJS) | App de noticias con registro, comentarios y filtrado | Next.js · React · CSS Modules |
-| 🌤️ [**app-Clima**](https://github.com/MendozaDavidprogam/app-Clima) | App del clima según tu ubicación | JavaScript · HTML · CSS |
-| 🪪 [**TK_CRUD**](https://github.com/MendozaDavidprogam/TK_CRUD) | CRUD de escritorio con Tkinter | Python · Tkinter · SQLAlchemy · SQLite |
+> ⚡ **100% automático** — GitSkins elige y dibuja tus mejores repos solos (con descripción, lenguaje y % de uso). Si creas un repo nuevo y entra al top, aparece aquí sin tocar nada.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=MendozaDavidprogam&theme=github-dark&mode=dark" alt="Proyectos destacados de David Mendoza" width="100%" />
+</p>
 
 ## 🔗 Conecta conmigo
 <p align="center">
