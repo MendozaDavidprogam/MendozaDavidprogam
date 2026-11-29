@@ -35,20 +35,15 @@
   <img src="https://www.gitskins.com/api/section/stack?username=MendozaDavidprogam&theme=github-dark&mode=dark" alt="Lenguajes más usados de David Mendoza" width="100%" />
 </p>
 
-> ## 🧰 Herramientas que uso
+> ## 🧰 Stack tecnológico
+> ⚡ **Auto-actualizado por GitHub Actions** — lee los lenguajes de tus repos cada 6 h y regenera estos iconos solos.
+> <!-- STACK:UPDATED: pendiente de primera ejecución -->
+
+<!-- STACK:AUTO:START -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="44" height="44" style="margin: 4px;" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="44" height="44" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" width="44" height="44" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="NestJS" width="44" height="44" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="44" height="44" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="44" height="44" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="44" height="44" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="44" height="44" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="44" height="44" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="44" height="44" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="44" height="44" style="margin: 4px;" />
+  <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,docker&perline=12" alt="Stack tecnológico de David Mendoza (auto-actualizado)" />
 </p>
+<!-- STACK:AUTO:END -->
 
 ## 🚀 Proyectos destacados
 

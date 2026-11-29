@@ -1,0 +1,117 @@
+name: Update tech stack icons automatically
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # cada 6 horas
+  workflow_dispatch:        # también se puede lanzar a mano
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  update-stack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Compute top languages from repos and regenerate icon block
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          USER="${{ github.repository_owner }}"
+
+          # 1) Descargar repos públicos del usuario
+          curl -s -H "Authorization: token $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/users/$USER/repos?per_page=100&type=owner" > repos.json
+
+          # 2) Sumar bytes por lenguaje (peso real del código) + topics como tecnologías extra
+          declare -A BYTES
+          while read -r url; do
+            curl -s -H "Authorization: token $GH_TOKEN" "$url" | jq -r 'to_entries[] | "\(.key) \(.value)"' \
+              | while read -r lang bytes; do echo "$lang $bytes"; done
+          done < <(jq -r '.[].languages_url' repos.json) > langs_raw.txt
+          awk '{B[$1]+=$2} END {for (l in B) print B[l], l}' langs_raw.txt | sort -rn > langs_sorted.txt
+
+          # topics de los repos (si los agregas, también cuentan como tecnología)
+          jq -r '.[].topics[]?' repos.json | tr '[:upper:]' '[:lower:]' | sort -u > topics.txt
+
+          # 3) Mapear lenguaje/topic -> id de skillicons.dev
+          map_lang() {
+            case "$1" in
+              javascript) echo js;;        typescript) echo ts;;       python) echo py;;
+              html) echo html;;            css) echo css;;            dockerfile) echo docker;;
+              java) echo java;;            c) echo c;;                cpp|c++) echo cpp;;
+              csharp) echo cs;;            go) echo go;;              rust) echo rust;;
+              php) echo php;;              ruby) echo ruby;;          swift) echo swift;;
+              kotlin) echo kotlin;;        shell|bash) echo bash;;    r) echo r;;
+              sql) echo mysql;;            react) echo react;;        nextjs|next) echo nextjs;;
+              vite) echo vite;;            nestjs|nest) echo nestjs;; nodejs|node) echo nodejs;;
+              mongodb|mongo) echo mongodb;; sqlite) echo sqlite;;    postgresql|postgres) echo postgres;;
+              mysql) echo mysql;;          redis) echo redis;;        express) echo express;;
+              tailwindcss|tailwind) echo tailwind;; bootstrap) echo bootstrap;;
+              vercel) echo vercel;;        git) echo git;;            vscode) echo vscode;;
+              linux) echo linux;;          *) echo "";;
+            esac
+          }
+
+          ICONS=""
+          SEEN=""
+          # lenguajes por peso (top 8)
+          while read -r bytes lang; do
+            id=$(map_lang "$(echo "$lang" | tr '[:upper:]' '[:lower:]')")
+            [ -z "$id" ] && continue
+            case " $SEEN " in *" $id "*) continue;; esac
+            SEEN="$SEEN $id"
+            ICONS="${ICONS:+$ICONS,} $id"
+            [ "$(echo $SEEN | wc -w)" -ge 8 ] && break
+          done < langs_sorted.txt
+          # topics extra (hasta 12 en total)
+          while read -r topic; do
+            id=$(map_lang "$topic")
+            [ -z "$id" ] && continue
+            case " $SEEN " in *" $id "*) continue;; esac
+            SEEN="$SEEN $id"
+            ICONS="${ICONS:+$ICONS,}$id"
+            [ "$(echo $SEEN | wc -w)" -ge 12 ] && break
+          done < topics.txt
+          ICONS=$(echo "$ICONS" | tr -d ' ')
+          echo "Iconos detectados: $ICONS"
+
+          # 4) Generar el bloque HTML de iconos (skillicons.dev: una sola imagen con todos)
+          STACK_BLOCK="<!-- STACK:AUTO:START -->
+<p align=\"center\">
+  <img src=\"https://skillicons.dev/icons?i=${ICONS}&perline=12\" alt=\"Stack tecnológico de $USER (auto-actualizado)\" />
+</p>
+<!-- STACK:AUTO:END -->"
+
+          # 5) Reemplazar el bloque entre marcadores en el README
+          if grep -q 'STACK:AUTO:START' README.md; then
+            awk -v block="$STACK_BLOCK" '
+              /STACK:AUTO:START/ {print block; skip=1; next}
+              /STACK:AUTO:END/   {skip=0; next}
+              !skip {print}
+            ' README.md > README.new.md && mv README.new.md README.md
+          else
+            echo "ERROR: faltan los marcadores STACK:AUTO en el README" >&2; exit 1
+          fi
+
+          # 6) Fecha de última actualización visible
+          sed -i "s/<!-- STACK:UPDATED:[^>]*-->/<!-- STACK:UPDATED: $(date -u +%Y-%m-%d\ %H:%M\ UTC) -->/" README.md
+
+      - name: Commit if changed
+        run: |
+          if ! git diff --quiet README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: auto-actualizar iconos del stack [skip ci]"
+            git push
+            echo "✅ Stack actualizado"
+          else
+            echo "Sin cambios en el stack"
+          fi
