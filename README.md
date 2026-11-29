@@ -1,20 +1,12 @@
 <!-- ═══════════════════════════════════════════════════════
      DAVID MENDOZA — README.md (diseño estilo GitSkins)
      github.com/MendozaDavidprogam
-     Banner animado propio: assets/dark.gif · assets/light.gif
+     Banner animado: assets/banner-gitskins.gif
      ═══════════════════════════════════════════════════════ -->
 
 <h1 align="center">Hola <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> soy David Mendoza</h1>
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MendozaDavidprogam/MendozaDavidprogam/main/assets/dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MendozaDavidprogam/MendozaDavidprogam/main/assets/light.gif">
-  <img alt="David Mendoza — Desarrollador Full-Stack" src="https://raw.githubusercontent.com/MendozaDavidprogam/MendozaDavidprogam/main/assets/dark.gif" width="100%">
-</picture>
-
-</div>
+<img src="https://raw.githubusercontent.com/MendozaDavidprogam/MendozaDavidprogam/main/assets/banner-gitskins.gif" alt="Banner animado de David Mendoza" width="100%" />
 
 ## 📌 Sobre mí
 - 💡 <em>Desarrollador junior en constante aprendizaje, de Barquisimeto, Venezuela 🇻🇪. Estudio <strong>Análisis de Sistemas</strong> y construyo aplicaciones web reales: desde una Pokédex en React hasta un portal de noticias full-stack con NestJS y MongoDB.</em>
