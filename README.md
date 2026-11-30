@@ -29,14 +29,14 @@
 
 ## 🛠️ Lenguajes & Stack
 
-> ⚡ **100% automático** — esta tarjeta lee tus repositorios en tiempo real: si subes un repo nuevo en otro lenguaje, aparece solo.
+> ⚡ **100% automático** — esta tarjeta lee los repositorios en tiempo real: si se sube un repo nuevo en otro lenguaje, aparece solo.
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=MendozaDavidprogam&theme=github-dark&mode=dark" alt="Lenguajes más usados de David Mendoza" width="100%" />
 </p>
 
 > ## 🧰 Stack tecnológico
-> ⚡ **Auto-actualizado por GitHub Actions** — lee los lenguajes de tus repos cada 6 h y regenera estos iconos solos.
+> ⚡ **Auto-actualizado por GitHub Actions** — lee los lenguajes de los repos cada 6 h y regenera estos iconos solos.
 > <!-- STACK:UPDATED: pendiente de primera ejecución -->
 
 <!-- STACK:AUTO:START -->
@@ -47,7 +47,7 @@
 
 ## 🚀 Proyectos destacados
 
-> ⚡ **100% automático** — GitSkins elige y dibuja tus mejores repos solos (con descripción, lenguaje y % de uso). Si creas un repo nuevo y entra al top, aparece aquí sin tocar nada.
+> ⚡ **100% automático** — GitSkins elige y dibuja los mejores repos solos (con descripción, lenguaje y % de uso). Al crear un repo nuevo y entra al top, aparece aquí.
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/projects?username=MendozaDavidprogam&theme=github-dark&mode=dark" alt="Proyectos destacados de David Mendoza" width="100%" />
